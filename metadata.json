@@ -1,0 +1,6 @@
+{
+  "name": "TravelMind AI",
+  "description": "Your Journey. Your Budget. Your Intelligence. AI-powered travel planning, smart budgeting, destination discovery, and trip management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
